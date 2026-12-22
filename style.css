@@ -1,0 +1,72 @@
+
+body{
+    background-color: rgb(15, 15, 15);
+    min-height: 100vh;
+    color: rgb(205, 222, 219);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+#dump{
+    color: rgb(244, 239, 239);
+}
+
+.container{
+   
+max-width: 900px;
+margin: 40px auto;
+    display: flex;
+     flex-direction: column;  
+        gap: 10px
+    
+       
+} 
+
+.main-text{
+     background-color: gray;
+    display: flex;
+    flex-direction: column;
+     justify-content: center; 
+    align-content: center;
+    /* padding: 5px; */
+}
+
+.ques{
+    display: flex;
+    justify-content: space-between;
+    align-items: center ;
+    padding: 0 20px;
+    user-select: none;
+    cursor: pointer;
+     transition: 0.3s ease;
+}
+
+.ques:hover{
+    background-color: rgb(79, 79, 79);
+   
+}
+
+.ques span{
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1;
+    transition: 0.1s ease;
+    padding: 5px;
+    
+}
+
+.span_show{
+    transform: rotate(45deg);
+}
+
+.answer{
+ display: none;
+border-top: 4px solid  rgb(15, 15, 15);
+padding: 0 20px;
+transition: 3s ease;
+}
+
+.show{
+    display: block;
+    transition: 3s ease-in;
+}
